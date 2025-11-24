@@ -26,7 +26,9 @@ const Footer : React.FC = () => {
                         <a href="https://www.instagram.com/bimo.rbxm/" target="_blank" rel="noopener noreferrer">
                             <Image src='/instagram.png' alt='instagram' width={24} height={24} />
                         </a>
-                        <Image src='/behance.png' alt='instagram' width={24} height={24} />
+                        <a href="https://www.behance.net/bimofiprayoga">
+                            <Image src='/behance.png' alt='instagram' width={24} height={24} />
+                        </a>
                         <Image src='/linkedIn.png' alt='instagram' width={24} height={24} />
                     </div>
                     <p className="text-sm">© 2025 Bimo, All rights reserved</p>

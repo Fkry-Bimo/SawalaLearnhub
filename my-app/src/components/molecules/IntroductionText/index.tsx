@@ -1,8 +1,6 @@
 import React from 'react'
 import Image from 'next/image'
 import { Button } from '@/components/ui/button'
-import CardLarge from '../Card/Card4';
-import CardSmall2 from '../Card/Card3';
 import Card1 from '@/components/molecules/Card/Card1';
 import Card3 from '../Card/Card3';
 import Card4 from '../Card/Card4';

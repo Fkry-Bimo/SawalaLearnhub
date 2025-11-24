@@ -3,10 +3,10 @@ import Image from 'next/image';
 import React from 'react';
 import StyleSection from '../styleGuide';
 import Showcase from '@/components/organisms/Showcase';
-import { CalendarSearch } from 'lucide-react';
 import Showcase2 from '@/components/organisms/Showcase2';
 import Footer from '@/components/templates/Footer';
 import Swot from '../Swot';
+import VisualDesignSL from '@/components/molecules/VisualDesignSL';
 
 const DetailProjekHeader = () => {
     return (
@@ -36,23 +36,23 @@ const DetailProjekHeader = () => {
                 <div className=''>
                     <Showcase
                         title="Product Overview"
-                        description={["Sawala LearnHub is a digital platform designed to support internship programs (PKL). The app helps students, mentors, and employees to manage tasks, share learning resources, and document internship progress in one centralized place.", "With features such as task management, knowledge archive, user posts & media sharing, and role-based access (student, mentor, employee), Sawala LearnHub creates a more organized, transparent, and collaborative learning experience."]}
+                        description={["Sawala LearnHub adalah aplikasi berbasis komunitas yang dirancang untuk mempermudah proses pembelajaran dan kolaborasi antara siswa PKL, mentor, dan karyawan perusahaan. Platform ini berfokus pada manajemen aktivitas selama masa magang, berbagi pengetahuan, dan komunikasi antaranggota secara efisien."]}
                         imageSrc="/mockup4.svg"
                         imageAlt="image-mockup"
                         imageWidth={200}
                         imageHeight={368}
                     />
                     <Showcase2
-                        title="Goals"
-                        description={["Create a user-friendly platform that simplifies task management and progress tracking for students during their internships.", "Facilitate better communication and collaboration between students, mentors, and employees through integrated features.", "Provide easy access to learning resources and documentation to enhance the overall internship experience."]}
+                        title="Problem Statement & Approach"
+                        description={["Selama pelaksanaan PKL, banyak siswa kesulitan mengatur tugas harian, melaporkan progres, dan berkomunikasi dengan mentor perusahaan. Prosesnya sering dilakukan lewat chat pribadi atau dokumen terpisah, bikin data susah dilacak dan progress sulit dimonitor. Sementara itu, mentor dan karyawan juga butuh sistem yang rapi buat memantau siswa, memberi evaluasi, dan berbagi pengetahuan — tanpa harus ribet lewat banyak platform.", "Untuk mengatasi masalah tersebut, Sawala LearnHub dikembangkan sebagai platform pembelajaran dan monitoring berbasis komunitas yang menghubungkan siswa PKL dengan mentor dan karyawan perusahaan. Melalui fitur seperti Task Management, Knowledge Sharing, Resources Learning, dan User Management, aplikasi ini membantu semua pihak berinteraksi dengan efisien dalam satu ekosistem."]}
                         imageSrc="/mockup1.svg"
                         imageAlt="image-mockup"
                         imageWidth={296}
                         imageHeight={368}
                     />
                     <Showcase
-                        title="Challenges"
-                        description={["Designing an intuitive interface that caters to the needs of different user roles (students, mentors, employees) while ensuring ease of use.", "Incorporating features that effectively support task management, resource sharing, and progress tracking without overwhelming users.", "Ensuring the platform is accessible and responsive across various devices to accommodate users' preferences."]}
+                        title="Target Audience"
+                        description={["Aplikasi Sawala LearnHub ditujukan untuk dua jenis pengguna utama, yaitu siswa PKL dan karyawan. Siswa PKL menggunakan aplikasi ini untuk mengunggah tugas, melihat progress kegiatan magang, serta mengakses sumber pembelajaran. Sementara itu, karyawan berperan sebagai pembimbing sekaligus admin yang memantau aktivitas siswa, memberikan tugas, meninjau hasil kerja, dan melakukan verifikasi akun. Dengan dua peran ini, Sawala LearnHub membantu menciptakan komunikasi dan pengelolaan kegiatan PKL yang lebih terstruktur dan efisien."]}
                         imageSrc="/mockup3.svg"
                         imageAlt="image-mockup"
                         imageWidth={200}
@@ -62,16 +62,16 @@ const DetailProjekHeader = () => {
                         <DesignProcess />
                     </div>
                     <Showcase2
-                        title="Challenges"
-                        description={["Designing an intuitive interface that caters to the needs of different user roles (students, mentors, employees) while ensuring ease of use.", "Incorporating features that effectively support task management, resource sharing, and progress tracking without overwhelming users.", "Ensuring the platform is accessible and responsive across various devices to accommodate users' preferences."]}
+                        title="Need"
+                        description={["Siswa membutuhkan platform yang dapat memudahkan mereka dalam mengakses informasi seputar PKL, mengumpulkan tugas, dan berinteraksi dengan pembimbing secara efisien tanpa harus bertatap muka langsung.","Sementara itu, karyawan atau admin membutuhkan sistem yang membantu mereka memantau aktivitas siswa, memeriksa laporan, serta mengelola data PKL dengan cepat dan terorganisir dalam satu platform terpusat."]}
                         imageSrc="/mockup1.svg"
                         imageAlt="image-mockup"
                         imageWidth={296}
                         imageHeight={368}
                     />
                     <Showcase
-                        title="Final Result"
-                        description={["Sawala LearnHub successfully delivers a comprehensive platform that addresses the needs of students, mentors, and employees involved in internship programs. The user-friendly interface and well-integrated features facilitate efficient task management, resource sharing, and progress tracking.", "The platform's role-based access ensures that each user has the appropriate tools and information to support their specific responsibilities, enhancing collaboration and communication among all parties.", "Overall, Sawala LearnHub significantly improves the internship experience by providing a centralized hub for learning and development."]}
+                        title="Goal"
+                        description={["Tujuan utama dari aplikasi Sawala LearnHub adalah menciptakan platform pembelajaran dan pengelolaan PKL yang efisien bagi siswa dan karyawan. Bagi siswa, aplikasi ini bertujuan membantu mereka belajar, mengumpulkan tugas, dan memantau progres PKL dengan mudah.","Sedangkan bagi karyawan atau admin, aplikasinya mempermudah proses pengelolaan data, pemantauan aktivitas siswa, serta komunikasi antar pihak secara terstruktur dan efisien."]}
                         imageSrc="/mockup2.svg"
                         imageAlt="image-mockup"
                         imageWidth={200}
@@ -81,6 +81,7 @@ const DetailProjekHeader = () => {
             </div>
             <div>
                 <StyleSection />
+                <VisualDesignSL/>
                 <Swot/>
             </div>
             <Footer />

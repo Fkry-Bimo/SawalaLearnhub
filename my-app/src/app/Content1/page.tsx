@@ -1,4 +1,5 @@
 import Navbar from '@/components/molecules/navbar'
+import VisualDesignSL from '@/components/molecules/VisualDesignSL'
 import DetailProjekHeader from '@/components/templates/DetailProjekHeader'
 import React from 'react'
 
@@ -10,10 +11,9 @@ const Content1 = () => {
         { label: "My Project", href: "/" },
         { label: "Contact", href: "/" }
       ]} />
-    <div className="flex-col flex gap-8">
-      <DetailProjekHeader/>
-    </div>
-      
+      <div className="flex-col flex gap-8">
+        <DetailProjekHeader />
+      </div>
     </div>
   )
 }
